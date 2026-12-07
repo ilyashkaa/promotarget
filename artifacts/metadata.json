@@ -1,0 +1,81 @@
+{
+  "selected_model": "cb_extended",
+  "selection_metric": "mean_monthly_precision_at_20",
+  "raw_features": [
+    "recency_days",
+    "customer_age_days",
+    "total_orders",
+    "total_purchase_days",
+    "total_gross_value",
+    "avg_order_value",
+    "avg_days_between_purchases",
+    "frequency_30d",
+    "frequency_90d",
+    "purchase_days_90d",
+    "monetary_30d",
+    "monetary_90d",
+    "unique_products_90d",
+    "quantity_90d"
+  ],
+  "features": [
+    "recency_days",
+    "customer_age_days",
+    "total_orders",
+    "total_purchase_days",
+    "total_gross_value",
+    "avg_order_value",
+    "avg_days_between_purchases",
+    "frequency_30d",
+    "frequency_90d",
+    "purchase_days_90d",
+    "monetary_30d",
+    "monetary_90d",
+    "unique_products_90d",
+    "quantity_90d",
+    "has_repeat_purchase",
+    "recency_to_avg_gap",
+    "purchase_days_per_30d"
+  ],
+  "candidate_features": [
+    "has_repeat_purchase",
+    "recency_to_avg_gap",
+    "purchase_days_per_30d"
+  ],
+  "candidate_feature_definitions": {
+    "has_repeat_purchase": "int(total_purchase_days > 1)",
+    "recency_to_avg_gap": "recency_days / avg_days_between_purchases",
+    "purchase_days_per_30d": "30 * total_purchase_days / max(customer_age_days, 30)"
+  },
+  "logistic_regression_model": "lr_raw",
+  "logistic_regression_features": [
+    "recency_days",
+    "customer_age_days",
+    "total_orders",
+    "total_purchase_days",
+    "total_gross_value",
+    "avg_order_value",
+    "avg_days_between_purchases",
+    "frequency_30d",
+    "frequency_90d",
+    "purchase_days_90d",
+    "monetary_30d",
+    "monetary_90d",
+    "unique_products_90d",
+    "quantity_90d"
+  ],
+  "horizon_days": 30,
+  "random_seed": 42,
+  "catboost_best_iteration": 190,
+  "catboost_tree_count": 191,
+  "demo_snapshot_date": "2011-11-01",
+  "test_previously_inspected": true,
+  "score_type": "estimated_probability",
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "catboost": "1.2.8",
+    "joblib": "1.6.0"
+  }
+}

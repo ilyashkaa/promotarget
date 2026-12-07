@@ -3,10 +3,12 @@ name = "promotarget"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
+    "catboost==1.2.8",
     "numpy>=2.4.6",
     "openpyxl>=3.1.5",
     "pandas>=3.0.6",
     "pyarrow>=26.0.0",
+    "streamlit>=1.45,<2",
 ]
 
 [dependency-groups]
