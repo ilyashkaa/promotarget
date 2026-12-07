@@ -9,6 +9,7 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-343434?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![CatBoost](https://img.shields.io/badge/CatBoost-38BDF8?style=flat-square&labelColor=242424)](https://catboost.ai/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-343434?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-PromoTarget-38BDF8?style=for-the-badge&logo=streamlit&logoColor=white)](https://promotarget.streamlit.app/)
 
 [Русская версия](README.ru.md) · [Modeling notebook](notebooks/02_modeling.ipynb) · [Quick start](#quick-start) · [Metrics](artifacts/test_metrics.csv)
 
